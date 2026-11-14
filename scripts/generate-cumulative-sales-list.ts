@@ -3,7 +3,12 @@ import path from 'node:path';
 
 export type ItemsList = Record<string, { name: string; program: string; sales: number; firstSeen: string; latestData: string }>;
 
-await using view = new Bun.WebView({ dataStore: { directory: './browser-profile' } });
+const { webSocketDebuggerUrl } = (await (await fetch('http://localhost:9222/json/version')).json()) as { webSocketDebuggerUrl: string };
+
+await using view = new Bun.WebView({
+    backend: { type: 'chrome', url: webSocketDebuggerUrl },
+    dataStore: { directory: './browser-profile' },
+});
 
 await view.navigate('https://www.usmint.gov/about/production-sales-figures/cumulative-sales');
 

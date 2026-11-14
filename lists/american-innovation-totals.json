@@ -246,7 +246,7 @@
                 "soldOut": false
             },
             "Denver": {
-                "total": 461400,
+                "total": 464100,
                 "soldOut": false
             }
         },
@@ -316,31 +316,31 @@
         },
         "Wisconsin": {
             "Philadelphia": {
-                "total": 523100,
+                "total": 523125,
                 "soldOut": false
             },
             "Denver": {
-                "total": 476500,
+                "total": 476525,
                 "soldOut": false
             }
         },
         "California": {
             "Philadelphia": {
-                "total": 633475,
+                "total": 633500,
                 "soldOut": false
             },
             "Denver": {
-                "total": 586075,
+                "total": 586225,
                 "soldOut": false
             }
         },
         "Minnesota": {
             "Philadelphia": {
-                "total": 522600,
+                "total": 522650,
                 "soldOut": false
             },
             "Denver": {
-                "total": 477425,
+                "total": 477450,
                 "soldOut": false
             }
         }

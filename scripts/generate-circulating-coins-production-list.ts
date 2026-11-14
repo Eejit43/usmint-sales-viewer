@@ -29,7 +29,12 @@ const alternativeDenominationNames: Record<string, string> = {
     /* eslint-enable @typescript-eslint/naming-convention */
 };
 
-await using view = new Bun.WebView({ dataStore: { directory: './browser-profile' } });
+const { webSocketDebuggerUrl } = (await (await fetch('http://localhost:9222/json/version')).json()) as { webSocketDebuggerUrl: string };
+
+await using view = new Bun.WebView({
+    backend: { type: 'chrome', url: webSocketDebuggerUrl },
+    dataStore: { directory: './browser-profile' },
+});
 
 await view.navigate('https://www.usmint.gov/about/production-sales-figures/circulating-coins-production');
 
