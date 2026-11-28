@@ -860,18 +860,18 @@
         },
         "2026": {
             "Philadelphia": {
-                "Semiquincentennial 5 Cents": 345400000,
+                "Semiquincentennial 5 Cents": 385700000,
                 "Semiquincentennial Dimes": 456000000,
-                "Quarter": 344600000,
-                "Semiquincentennial Half Dollars": 40200000,
+                "Quarter": 411700000,
+                "Semiquincentennial Half Dollars": 45900000,
                 "Native American Dollar": 3900000,
-                "Semiquincentennial President Donald J. Trump 2026 $1 Coin": 20500000
+                "Semiquincentennial President Donald J. Trump 2026 $1 Coin": 25700000
             },
             "Denver": {
-                "Semiquincentennial 5 Cents": 423600000,
-                "Semiquincentennial Dimes": 463500000,
-                "Quarter": 494000000,
-                "Semiquincentennial Half Dollars": 47600000,
+                "Semiquincentennial 5 Cents": 457400000,
+                "Semiquincentennial Dimes": 495000000,
+                "Quarter": 561200000,
+                "Semiquincentennial Half Dollars": 50000000,
                 "Native American Dollar": 3400000,
                 "Semiquincentennial President Donald J. Trump 2026 $1 Coin": 0
             }
@@ -1108,12 +1108,12 @@
                 "Denver": 126600000
             },
             "U.S. Constitution": {
-                "Philadelphia": 18400000,
-                "Denver": 143200000
+                "Philadelphia": 81400000,
+                "Denver": 144600000
             },
             "Gettysburg Address": {
-                "Philadelphia": 1400000,
-                "Denver": 1400000
+                "Philadelphia": 5400000,
+                "Denver": 67200000
             }
         }
     }

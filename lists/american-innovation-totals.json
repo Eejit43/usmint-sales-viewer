@@ -246,7 +246,7 @@
                 "soldOut": false
             },
             "Denver": {
-                "total": 464100,
+                "total": 474700,
                 "soldOut": false
             }
         },
@@ -306,7 +306,7 @@
     "2026": {
         "Iowa": {
             "Philadelphia": {
-                "total": 524475,
+                "total": 524575,
                 "soldOut": false
             },
             "Denver": {
@@ -316,7 +316,7 @@
         },
         "Wisconsin": {
             "Philadelphia": {
-                "total": 523125,
+                "total": 523250,
                 "soldOut": false
             },
             "Denver": {
@@ -326,21 +326,21 @@
         },
         "California": {
             "Philadelphia": {
-                "total": 633500,
+                "total": 633600,
                 "soldOut": false
             },
             "Denver": {
-                "total": 586225,
+                "total": 586350,
                 "soldOut": false
             }
         },
         "Minnesota": {
             "Philadelphia": {
-                "total": 522650,
+                "total": 522900,
                 "soldOut": false
             },
             "Denver": {
-                "total": 477450,
+                "total": 477525,
                 "soldOut": false
             }
         }
